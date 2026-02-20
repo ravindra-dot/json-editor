@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON Editor</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2>JSON Editor</h2>
+        </nav>
+    </header>
+
+    <main>
+        <div class="editor-container">
+            <div class="editor-wrapper">
+                <div id="jsonInput"></div>
+            </div>
+            <div class="buttons">
+                <button id="validateBtn" class="btn">Validate JSON</button>
+                <button id="formatBtn" class="btn">Format JSON</button>
+                <button id="clearBtn" class="btn">Clear</button>
+            </div>
+
+            <div id="output" class="output"></div>
+
+        </div>
+    </main>
+
+<script src="https://unpkg.com/monaco-editor@latest/min/vs/loader.js"></script>
+<script src="main.js"></script>
+
+</body>
+
+</html>

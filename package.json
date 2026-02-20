@@ -3,15 +3,16 @@
   "version": "1.0.0",
   "main": "main.js",
   "scripts": {
-    "dev": "concurrently \"vite\" \"wait-on http://localhost:5173 && electron .\"",
+    "dev": "cross-env NODE_ENV=development concurrently \"npx vite\" \"wait-on http://localhost:5173 && npx electron .\"",
     "build": "vite build",
-    "start": "electron ."
+    "start": "cross-env NODE_ENV=production npx electron ."
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "description": "",
   "dependencies": {
+    "cross-env": "^10.1.0",
     "react": "^19.2.4",
     "react-dom": "^19.2.4"
   },
